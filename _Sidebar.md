@@ -1,4 +1,5 @@
 * [Home](home)
-* [Command Object](Command-Object)
+* [Command object](Command-object)
+  * [Environment variables](Environment-variables)
   * [Arguments](Arguments)
 * [Examples](Examples)
