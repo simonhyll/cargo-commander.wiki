@@ -1,1 +1,0 @@
-Information about the command object and its various fields.
